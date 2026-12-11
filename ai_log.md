@@ -299,3 +299,31 @@ Boolean()
 
 Kiểm tra đáp án
 Ghi nhớ khi bảo vệ bài CodeGym: == cho phép ép kiểu ngầm định trước khi so sánh, còn === so sánh nghiêm ngặt cả kiểu dữ liệu lẫn giá trị.
+
+# 4. Tạo cho tôi vài case kiểm thử dựa vào case đã cho sẵn
+// Case 4: Nhập chuỗi "1" thay vì số 1
+console.log("Test Case 4 (String '1'):", checkDiscount("VIP", "1", 600));
+
+// Case 5: Nhập chuỗi "true"
+console.log("Test Case 5 (String 'true'):", checkDiscount("VIP", "true", 600));
+
+// Case 6: Nhập chuỗi chỉ chứa dấu cách
+console.log("Test Case 6 (Whitespace):", checkDiscount("VIP", "   ", 600));
+
+// Case 7: Nhập giá trị NaN
+console.log("Test Case 7 (NaN):", checkDiscount("VIP", NaN, 600));
+
+// Case 8: ADMIN không có voucher
+console.log("Test Case 8 (ADMIN without voucher):", checkDiscount("ADMIN", "", 100));
+
+// Case 9: VIP có voucher nhưng đơn hàng dưới 500
+console.log("Test Case 9 (VIP order < 500):", checkDiscount("VIP", "VIP2026", 400));
+
+// Case 10: MEMBER có đơn hàng trên 1000 nhưng không có voucher
+console.log("Test Case 10 (MEMBER without voucher):", checkDiscount("MEMBER", "", 1200));
+
+// Case 11: MEMBER có đơn hàng dưới 1000
+console.log("Test Case 11 (MEMBER order < 1000):", checkDiscount("MEMBER", "VIP2026", 800));
+
+// Case 12: Vai trò không hợp lệ
+console.log("Test Case 12 (Unknown role):", checkDiscount("GUEST", "VIP2026", 1200));
